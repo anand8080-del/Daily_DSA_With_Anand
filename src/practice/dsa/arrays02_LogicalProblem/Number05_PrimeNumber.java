@@ -6,8 +6,13 @@ public class Number05_PrimeNumber {
 		
 		//the Number is Divisible by Own only This Numbers is Known as Prime Numbers
 		
-        		
 			
 	}
 
 }
+
+
+
+
+
+
