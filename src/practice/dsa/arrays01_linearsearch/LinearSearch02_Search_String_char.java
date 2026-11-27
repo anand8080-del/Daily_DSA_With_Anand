@@ -7,7 +7,7 @@ public class LinearSearch02_Search_String_char {
 	public static void main(String[] args) {
 		
 		
-		// Searching the Element in the String Using a Linear Search Algorithm
+		// Searching the Character in the String Using a Linear Search Algorithm
 		
 		String name = "mangesh";
 		

@@ -6,7 +6,7 @@ public class LinearSearch02_FisrtCode {
 		
 	   int[] arr = {10,20,30,8732164,382,2197,2187,21,8,387,982};
 	   
-	 int result =  search(arr, 42781);
+	 int result =  search(arr, 382);
 	 
 	 System.out.println(result);
 	   

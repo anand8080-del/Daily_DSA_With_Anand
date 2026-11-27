@@ -11,7 +11,6 @@ public class Array20_MoveZeroAtEndRevise {
 	
 	moveAllAtEnd(arr);
 	
-
 }
 	
 	public static void moveAllAtEnd(int arr[])

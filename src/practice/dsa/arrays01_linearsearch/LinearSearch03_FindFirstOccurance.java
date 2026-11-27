@@ -10,6 +10,7 @@ public class LinearSearch03_FindFirstOccurance {
 	
 	boolean verifiedNum[] = new boolean[arr.length];
 	
+	
 	int target =2;
 	
 	findFirstOccurance(arr, target, verifiedNum);
