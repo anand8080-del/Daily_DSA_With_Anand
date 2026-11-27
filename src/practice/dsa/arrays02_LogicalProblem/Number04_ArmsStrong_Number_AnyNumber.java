@@ -46,6 +46,10 @@ public class Number04_ArmsStrong_Number_AnyNumber {
 	    }
 	
 	
+	
+	
+	
+	
 }
 
 
