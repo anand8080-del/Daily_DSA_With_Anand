@@ -41,8 +41,7 @@ public class String04_FindVowelsandConsonants {
 		
 		System.out.println(Arrays.toString(str1));
 		
-		System.out.println(Arrays.toString(str2));
-		
+		System.out.println(Arrays.toString(str2));	
 		
 	}
 
