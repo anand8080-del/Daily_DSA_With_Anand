@@ -40,13 +40,9 @@ public class String06_Find_First_NonRepeated_Character {
 			}	
 				if(counter==1) {
 					
-					System.out.println("The Non Repeated char in First Order");
+					System.out.println("The Non Repeated char in First Order: "+chr[i]);
 				}
-				
-				
-				
-				
-				
+		
 		}
 		
 		return 0;
