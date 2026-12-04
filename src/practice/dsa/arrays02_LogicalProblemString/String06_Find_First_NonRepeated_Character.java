@@ -43,6 +43,10 @@ public class String06_Find_First_NonRepeated_Character {
 					System.out.println("The Non Repeated char in First Order");
 				}
 				
+				
+				
+				
+				
 		}
 		
 		return 0;
