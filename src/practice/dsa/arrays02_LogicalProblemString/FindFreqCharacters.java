@@ -6,6 +6,7 @@ public class FindFreqCharacters {
 	
 	public static void main(String[] args) {
 		
+		
 		String state = "maharashtra";
 		
 		char[] chr = state.toCharArray();
