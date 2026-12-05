@@ -48,7 +48,7 @@ public class String07_Remove_Duplicate_Characters {
 		}
 		
 		
-		return "";
+		return "    ";
 	}
 
 }
