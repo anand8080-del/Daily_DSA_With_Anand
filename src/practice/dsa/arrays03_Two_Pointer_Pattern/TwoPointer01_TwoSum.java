@@ -1,47 +1,47 @@
 package practice.dsa.arrays03_Two_Pointer_Pattern;
 
 import java.util.Arrays;
+import java.util.Vector;
 
 public class TwoPointer01_TwoSum {
 	
 	public static void main(String[] args) {
 		
-		int[] arr = {1,3,5,6,8,9,16,25,66,78,98};  // Array is Sorted   //first Pointer start from 0 and Another is n-1
+		//becouse of the two pointer No need to use Nested Loop
+		//Time Complexity is 0(n)
+		//Space Complexity is 0(1)
 		
-		int target=41;
+		int[] numbers = {2,7,11,15};  
 		
-	//	twosum(arr, target);
+		int target=9;
 		
-		
-		System.out.println(1+1+"hello world");
+		System.out.println(Arrays.toString(twoSum(numbers, target)));
 		
 	}
+
+	public static int[] twoSum(int[] numbers, int target)
+	{
+		int left=0;                   // this is the first Pointer
+		int rigth=numbers.length-1;  // this is the Second Pointer
+		
+		while(left<rigth)
+		{
+			int sum = numbers[left] + numbers[rigth];
+			
+			if(sum==target)
+			{
+				return new int[] {left+1, rigth+1};    
+			}
+			else if(sum<target)
+			{
+				left++;
+			}
+			else 
+			{
+				rigth--;
+			}
+		}
+		
+		return new int[] {};
+	}
 }
-	
-//	public static int twosum(int[] arr, int target)
-//	{
-//		for(int i=0;i<arr.length;i++)
-//		{
-//			for(int j=arr.length-1;j>0;j++)
-//			{
-//				if(i<j)
-//				{
-//					if(arr[i]+arr[j]==target)
-//					{
-//						System.out.println(i);
-//						System.out.println(j);
-//					}
-//				}
-//				else
-//				{
-//					break;
-//				}
-//			}
-//			
-//			break;
-//		}
-//		
-//		return 0;
-//	}
-//
-//}

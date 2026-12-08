@@ -7,7 +7,7 @@ public class Array04_Find_the_Largest_Element {
 		//find the largest Elements in Array
 		// same opposite logic for the find the lowest number in Array
 		
-		int [] arr = {13,21,214,412,1,2142,414,-1242,-21,124,124,123,122};
+		int [] arr = {13,21,214,412,1,2142,414,1242,-21,124,124,123,122};
 		
 		int num=Integer.MAX_VALUE;
 		
