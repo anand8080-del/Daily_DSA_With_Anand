@@ -41,7 +41,62 @@ public class Number03_ArmsStrong_Number {
 	  {
 		  System.out.println("Number is Not Armstrong Result is: "+result);
 	  }
+	  
+	  
+	  
+	  
 	
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  // For The Any Of the Number Use This Approch
+	  
+	  int numbra =1634;
+	  
+	  int temp1 = numbra;
+	  
+	  int temp2 = numbra;
+	  
+	  int counter=0;
+	  
+	  int sum=0;
+	  
+	  while(temp1>0)
+	  {  
+		counter++;
+		temp1=temp1/10;    
+	  }
+	 
+	  while(temp2>0)
+	  {
+		  int ssr = temp2%10;
+		  
+		  int power=1;
+		  
+		  for(int i=1;i<=counter;i++)
+		  {
+			  power = power*ssr;   //27
+		  }
+		  
+		  sum=sum+power;
+		  
+		  temp2=temp2/10;
+		  
+	  }
+	  
+	   if(numbra==sum)
+	   {
+		   System.out.println("Number Is an Palindrome: "+sum);
+	   }
+	   else {
+		   
+		   System.out.println("Number Is Not a Palindrome: "+sum);
+	   }
 	
 	}
 
