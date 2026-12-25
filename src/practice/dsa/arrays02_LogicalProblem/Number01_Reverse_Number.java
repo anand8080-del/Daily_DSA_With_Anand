@@ -51,15 +51,6 @@ public class Number01_Reverse_Number {
 		
 		
 		
-		
-		
-		
-		
-		
-		
-		
-		
-		
 	}
 	
 	

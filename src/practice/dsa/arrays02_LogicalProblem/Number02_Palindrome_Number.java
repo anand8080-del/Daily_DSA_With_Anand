@@ -25,6 +25,43 @@ public class Number02_Palindrome_Number {
 		{
 			System.out.println("Number is Not a Palindrome "+reverse);
 		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		int numb = 121;
+		
+		int original = numb;
+				
+		int rev=0;
+		
+		while(numb>0)
+		{
+			int s1= numb%10;   //1
+			
+			rev = rev * 10 + s1;    //0*10+1 = 1 , 1*10+2 = 12, 12*10+1 = 121
+			
+			numb=numb/10;	
+			
+			
+		}
+		
+		
+		if(numb==rev)
+		{
+			System.out.println("The Number is Palindrome: "+ rev);
+		}
+		else {
+			
+			System.out.println("The Number Is Not a Palindrome: "+ rev);
+		}
+		
 	}
 
 }
