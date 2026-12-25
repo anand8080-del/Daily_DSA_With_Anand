@@ -4,8 +4,12 @@ public class TwoPointer03_ThreeSum {
 	
 	public static void main(String[] args) {
 		
-		String s ="fEQGAD";
+		int[] nums = {-1, 0, 1, 2, -1, -4}; // we nned to find the sum of three is equal to 0
+		
+		int target=0;
 		
 	}
+	
+	
 
 }

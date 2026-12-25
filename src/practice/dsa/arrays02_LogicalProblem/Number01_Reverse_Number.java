@@ -23,6 +23,43 @@ public class Number01_Reverse_Number {
 		}
 		
 		System.out.println(reverse);
+		
+		
+		
+		
+		
+		
+	// reverse the Number 
+		
+		int pan = 2345678;
+		
+		int rev =0;
+		
+		while(pan>0)
+		{
+			int s1=pan%10;
+			
+			rev=rev*10+s1;
+			
+			pan=pan/10;
+		}
+		
+		
+		System.out.println(rev);
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
 	}
 	
 	
