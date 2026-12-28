@@ -33,6 +33,33 @@ public class Number05_PrimeNumber {
     	   
        
        
+       
+       
+       // find the Prime Numbers
+       
+       int numbra = 3;
+       
+       boolean flager = true;
+      
+       
+       for(int i=2;i<numbra/2;i++)   // for the Checking The Number Is Prime Or Not Always Loop Start From The @ Because 1 Is Divisible For The Each and Every Number
+       {
+    	   if(numbra%i==0)
+    	   {
+    		   flager=false;
+    		   break;
+    	   }
+    	   
+       }
+       
+       if(flager==true)
+       {
+    	   System.out.println("The Number is a Prime Number: "+ numbra);
+       }
+       else
+       {
+    	   System.out.println("The Number is Not a Prime Number: "+numbra);
+       }
 	}
 
 }
