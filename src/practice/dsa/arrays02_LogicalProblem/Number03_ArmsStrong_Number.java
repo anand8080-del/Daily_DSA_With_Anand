@@ -97,6 +97,63 @@ public class Number03_ArmsStrong_Number {
 		   
 		   System.out.println("Number Is Not a Palindrome: "+sum);
 	   }
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   // Find the ArmsStrong Number 
+	   
+	   int ana=153;
+	   
+	   int tempr1 = ana;
+	   
+	   int tempr2=ana;
+	   
+	   int count=0;
+	   
+	   
+	   
+	   while(tempr1>0)
+	   {
+		   count++;
+		   tempr1=tempr1/10;
+	   }
+	   
+	   int summer=0;
+	   
+	  while(tempr2>0)
+	  {
+		  int power=1;
+		  
+		  int ssr= tempr2%10;
+		  
+		  for(int i=1;i<=count;i++)
+		  {
+			  power=power*ssr;
+		  }
+		  
+		  tempr2=tempr2/10;
+		  summer=summer+power;
+		  
+		
+	  }
+	  
+	if(ana==summer)
+	{
+		System.out.println("The Number is Palindrome: "+summer);
+	}
+	else
+	{
+		System.out.println("The Number is Not a Palindrome: "+summer);
+	}
 	
 	}
 
