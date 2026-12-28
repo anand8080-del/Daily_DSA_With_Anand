@@ -28,6 +28,22 @@ public class String01_ReverseString {
 		
 		
 		
+		
+		// reverse the String 
+		
+		
+		String namer = "anand";
+		
+		char[] chr1 = namer.toCharArray();
+		
+		for(int i=chr1.length-1;i>=0;i--)
+		{
+			System.out.print(chr1[i]);
+		}
+		
+		
+		
+		
 	}
 
 }

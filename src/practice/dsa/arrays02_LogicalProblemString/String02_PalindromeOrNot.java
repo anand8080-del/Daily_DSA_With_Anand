@@ -8,7 +8,8 @@ public class String02_PalindromeOrNot {
 		
 		String str =palindrome(name);
 		
-		System.out.println(str);
+		System.out.println(str);		
+		
 	}
 	
 	public static String palindrome(String name)
@@ -36,6 +37,11 @@ public class String02_PalindromeOrNot {
 			System.out.print("String is Not Palindrome: ");
 			return result;
 		}
+		
+		
+		
+		
+		
 				
 		
 	}
