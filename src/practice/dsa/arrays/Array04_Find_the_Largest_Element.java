@@ -1,4 +1,7 @@
 package practice.dsa.arrays;
+import java.util.*;
+import java.lang.*;
+import java.util.Arrays;
 
 public class Array04_Find_the_Largest_Element {
 	
@@ -21,6 +24,27 @@ public class Array04_Find_the_Largest_Element {
 		}
 		
 		System.out.println("The Highest number is: "+num);
+		
+		
+		
+		
+		
+		
+		// find the highest Number in an Array
+		
+		int[] arr4 = {32,45,6,7,77,7,88,98,5,43,2,22,11};
+		
+		int max=0;
+		
+		for(int i=0;i<arr4.length;i++)
+		{
+			if(arr4[i]>max)
+			{
+				max=arr4[i];
+			}
+		}
+		
+		System.out.println(max);
 	}
 
 }
