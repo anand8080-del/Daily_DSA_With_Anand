@@ -23,6 +23,29 @@ public class Array08_reverse_Array {
 	      reverse(arr);
 	      
 	    System.out.println(Arrays.toString(arr));
+	    
+//	    
+//	    int[] arrr = {432,432,43,43,432,432,43,543,543,543,43,43,432,432,765,765,987};
+//	    
+//	    int first=0;
+//	    int last = arrr.length-1;
+//	    
+//	    for(int i=0;i<arr.length;i++)
+//	    {
+//	    	int temp=arrr[first];
+//	    	arrr[first]=arrr[last];
+//	    	arrr[last]=temp;
+//	    	
+//	    	
+//		    first++;
+//		    last--;
+//	    }
+//	    
+//
+//	    
+//	    System.out.println(Arrays.toString(arrr));
+//	    
+	    
 		
 	}
 	
