@@ -13,6 +13,29 @@ public class Array11_FindSecondHighest {
 	int[] arr = {12,342,3425,3552,253253,325,25,53253,253,523,53,253,52,-2746,72136,-216,72,-187324};
 	
 	secondHighest(arr);
+	
+	
+	
+	int[] ars = {12,34,5,6,66,66,666,6666,77,89,9999,99};
+	
+	int highest=Integer.MIN_VALUE;
+	
+	int secondHighest=Integer.MIN_VALUE;
+	
+	  for(int i=0;i<ars.length;i++)
+	  {
+		  if(ars[i]>highest)
+		  {
+			  secondHighest=highest;
+			  highest=ars[i];
+			 
+		  }
+	  }
+	  
+	  System.out.println(highest);
+	  
+	  System.out.println("The Second Highest Number is: "+secondHighest);
+	  
 	}
 	
 	public static void secondHighest(int [] arr)
