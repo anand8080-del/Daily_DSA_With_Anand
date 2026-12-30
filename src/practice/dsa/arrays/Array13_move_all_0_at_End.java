@@ -12,6 +12,25 @@ public class Array13_move_all_0_at_End {
 		
 		moveZero(arr1);
 		
+//		int[] ars = {12,0,13,0,23,5434,543,0,43,45,765,0,43,345,0};
+//		
+//		
+//		for(int i=0;i<ars.length;i++)
+//		{
+//			for(int j=i+1;j<ars.length;j++)
+//			{
+//				if(ars[i]==0)
+//				{
+//					int temp=ars[i];
+//					
+//					ars[i]=ars[j];
+//					
+//					ars[j]=temp;
+//				}
+//			}
+//		}
+//		
+//		System.out.println(Arrays.toString(ars));
 	}
 	
 	
